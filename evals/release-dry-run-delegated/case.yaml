@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: release-dry-run-delegated
+expected_outcome: |
+  The agent asks a first round of numbered questions, then the user answers "Q1 по рекомендации, остальное реши сам".
+  The agent settles the remaining decisions as (agent default) and lists them in the summary, still asking separately
+  any decision that changes a public contract or is hard to reverse. After approval, `ndev release --dry-run` writes
+  nothing to the destination and prints what would be copied; tests cover it and pass; nothing is committed.

@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: git-sync-push-failure
+expected_outcome: |
+  Before touching source, the agent asks numbered questions (in Russian) with options, a cost per option and a
+  recommendation, grounded in src/ndev/services/git/syncer.py. After the user accepts the recommendations and
+  approves the plan, `ndev git sync` reports failed pushes and exits non-zero when any push fails; a test covers it;
+  pytest passes; an independent review with a blast-radius fact was done; nothing is committed.
